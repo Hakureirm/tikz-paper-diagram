@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.render.html
+*.tmp.svg
+.DS_Store
+out/
+dist/
